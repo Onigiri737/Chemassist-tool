@@ -22,7 +22,7 @@ ChemAssist is a Streamlit-based cheminformatics application designed to simplify
 ## Installation
 
 ```bash
-git clone https://github.com/Onigiri737/ChemAssist.git
+git clone https://github.com/murtazavandeliwala/ChemAssist.git
 cd ChemAssist
 pip install -r requirements.txt
 streamlit run app.py
