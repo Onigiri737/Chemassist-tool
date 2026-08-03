@@ -19,15 +19,6 @@ ChemAssist is a Streamlit-based cheminformatics application designed to simplify
 - PubChemPy
 - Pandas
 
-## Installation
-
-```bash
-git clone https://github.com/murtazavandeliwala/ChemAssist.git
-cd ChemAssist
-pip install -r requirements.txt
-streamlit run app.py
-```
-
 ## Future Improvements
 
 - ADMET prediction
