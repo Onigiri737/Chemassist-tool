@@ -29,7 +29,3 @@ ChemAssist is a Streamlit-based cheminformatics application designed to simplify
 
 ## Streamlit Link
 -https://chemassist-toolgit-y9iwdeqegunvw2zzlrozp3.streamlit.app/
-
-## License
-
-MIT License
